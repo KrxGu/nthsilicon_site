@@ -21,4 +21,4 @@ Any static host works. For GitHub Pages: Settings → Pages → deploy from the 
 
 ## Before going live
 
-Replace the `[YOUR EMAIL]` placeholder in the contact section (it appears twice).
+Contact email is set to krish@nthsilicon.com in the contact section of `index.html`.
