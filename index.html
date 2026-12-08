@@ -25,6 +25,7 @@
 body{margin:0;background:#E6E9E7}
 a{color:#22272A}a:hover{color:#2F6A6F}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #2F6A6F;outline-offset:4px;border-radius:4px}
+h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 @media (max-width: 760px){.nth-hide-sm{display:none!important}}
@@ -55,13 +56,13 @@ html{scroll-behavior:smooth}
 </header>
 
 <main>
-<section id="top" class="nth-x nth-hero" style="max-width: 1280px; margin: 0 auto; padding: 32px 40px 0; display: flex; flex-wrap: wrap; gap: 28px 64px; align-items: flex-end; justify-content: space-between">
+<section id="top" class="nth-x nth-hero" style="max-width: 1280px; margin: 0 auto; padding: 40px 40px 8px; display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: flex-end; justify-content: space-between">
 <h1 class="nth-h1" style="flex: 1 1 560px; margin: 0; max-width: 11em; font-weight: 300; font-size: clamp(48px, 6.4vw, 92px); line-height: 0.98; letter-spacing: -0.045em">Chip design that gets better every time it runs.</h1>
-<div style="flex: 1 1 360px; max-width: 470px; display: flex; flex-direction: column; gap: 24px; padding-bottom: 8px">
-<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4C575E">Nth Silicon turns your design flow into a closed loop. Changes are proposed, checked in seconds, and confirmed by your own signoff. Every run makes this design better, and your next design faster.</p>
+<div style="flex: 1 1 400px; max-width: 500px; display: flex; flex-direction: column; gap: 26px; padding-bottom: 10px">
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4C575E">Nth Silicon turns your design flow into a closed loop. Changes are proposed, checked in seconds and confirmed by your own signoff. Every run makes this design better, and your next design faster.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="#contact" style="text-decoration: none; padding: 16px 26px; border-radius: 999px; background: #2F6A6F; color: #F2F5F3; font-size: 17px; font-weight: 500">Become a design partner</a>
-<a href="#loop" style="text-decoration: none; padding: 15px 25px; border-radius: 999px; border: 1px solid #9AA5A8; font-size: 17px">See how the loop works</a>
+<a href="#contact" style="text-decoration: none; padding: 15px 24px; border-radius: 999px; background: #2F6A6F; color: #F2F5F3; font-size: 16px; font-weight: 500; white-space: nowrap">Become a design partner</a>
+<a href="#loop" style="text-decoration: none; padding: 14px 23px; border-radius: 999px; border: 1px solid #9AA5A8; font-size: 16px; white-space: nowrap">See how the loop works</a>
 </div>
 </div>
 </section>
@@ -122,114 +123,109 @@ html{scroll-behavior:smooth}
 </section>
 
 <section id="why" style="background: #DCE1DF">
-<div class="nth-x nth-sec" style="max-width: 1280px; margin: 0 auto; padding: 120px 40px; display: flex; flex-direction: column; gap: 56px">
-<h2 style="margin: 0; font-weight: 300; font-size: clamp(34px, 3.8vw, 54px); line-height: 1.06; letter-spacing: -0.035em">What changes for your team</h2>
+<div class="nth-x nth-sec" style="max-width: 1280px; margin: 0 auto; padding: 104px 40px; display: flex; flex-direction: column; gap: 48px">
+<h2 style="margin: 0; font-weight: 300; font-size: clamp(34px, 3.6vw, 50px); line-height: 1.08; letter-spacing: -0.03em">What changes for your team</h2>
 <ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 40px 32px">
-<li style="display: flex; flex-direction: column; gap: 10px; padding-top: 20px; border-top: 1px solid #A9B3B5">
-<h3 style="margin: 0; font-weight: 500; font-size: 21px; letter-spacing: -0.015em">Explore thousands of options, not a handful.</h3>
+<li style="display: flex; flex-direction: column; gap: 10px; padding-top: 22px; border-top: 1px solid #B3BCBE">
+<h3 style="margin: 0; font-weight: 500; font-size: 20px; line-height: 1.3; letter-spacing: -0.01em">Explore thousands of options, not a handful</h3>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4C575E">Fast checks let you search the design space instead of sampling it.</p>
 </li>
-<li style="display: flex; flex-direction: column; gap: 10px; padding-top: 20px; border-top: 1px solid #A9B3B5">
-<h3 style="margin: 0; font-weight: 500; font-size: 21px; letter-spacing: -0.015em">Reach tapeout sooner.</h3>
+<li style="display: flex; flex-direction: column; gap: 10px; padding-top: 22px; border-top: 1px solid #B3BCBE">
+<h3 style="margin: 0; font-weight: 500; font-size: 20px; line-height: 1.3; letter-spacing: -0.01em">Reach tapeout sooner</h3>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4C575E">Timing, power and area problems get found and fixed in hours, not weeks.</p>
 </li>
-<li style="display: flex; flex-direction: column; gap: 10px; padding-top: 20px; border-top: 1px solid #A9B3B5">
-<h3 style="margin: 0; font-weight: 500; font-size: 21px; letter-spacing: -0.015em">No surprises at signoff.</h3>
+<li style="display: flex; flex-direction: column; gap: 10px; padding-top: 22px; border-top: 1px solid #B3BCBE">
+<h3 style="margin: 0; font-weight: 500; font-size: 20px; line-height: 1.3; letter-spacing: -0.01em">No surprises at signoff</h3>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4C575E">Nothing counts as better until your own signoff tools agree.</p>
 </li>
-<li style="display: flex; flex-direction: column; gap: 10px; padding-top: 20px; border-top: 1px solid #A9B3B5">
-<h3 style="margin: 0; font-weight: 500; font-size: 21px; letter-spacing: -0.015em">Mornings start with fixes, not failures.</h3>
+<li style="display: flex; flex-direction: column; gap: 10px; padding-top: 22px; border-top: 1px solid #B3BCBE">
+<h3 style="margin: 0; font-weight: 500; font-size: 20px; line-height: 1.3; letter-spacing: -0.01em">Mornings start with fixes, not failures</h3>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4C575E">Overnight runs come back with root causes found and fixes ready for your engineers to review.</p>
 </li>
 </ul>
 </div>
 </section>
 
-<section id="problem" class="nth-x nth-sec" style="max-width: 1280px; margin: 0 auto; padding: 120px 40px; display: flex; flex-direction: column; gap: 64px">
-<div style="display: flex; flex-wrap: wrap; gap: 40px 80px; align-items: flex-start">
-<h2 style="flex: 1 1 400px; max-width: 12em; margin: 0; font-weight: 300; font-size: clamp(34px, 3.8vw, 54px); line-height: 1.06; letter-spacing: -0.035em">Every chip is thousands of decisions deep.</h2>
-<div style="flex: 1 1 480px; max-width: 36em; display: flex; flex-direction: column; gap: 22px; font-size: 19px; line-height: 1.65; color: #4C575E">
-<p style="margin: 0">Every decision, from architecture to routing, is only as good as the feedback on it. Today that feedback takes hours or days, so teams try a handful of options in a space that holds millions.</p>
-<p style="margin: 0">Only 14% of chip projects get first silicon right.<sup><a href="#source-1" id="ref-1" aria-label="Source 1" style="font-size: 13px; text-decoration: none; color: #2F6A6F">1</a></sup></p>
+<section id="problem" class="nth-x nth-sec" style="max-width: 1280px; margin: 0 auto; padding: 104px 40px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; gap: 32px 80px; align-items: flex-start">
+<h2 style="flex: 1 1 380px; max-width: 11em; margin: 0; font-weight: 300; font-size: clamp(34px, 3.6vw, 50px); line-height: 1.08; letter-spacing: -0.03em">Every chip is thousands of decisions deep.</h2>
+<div style="flex: 1 1 480px; max-width: 34em; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #4C575E">Every decision, from architecture to routing, is only as good as the feedback on it. Today that feedback takes hours or days, so teams try a handful of options in a space that holds millions.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #4C575E">Only 14% of chip projects get first silicon right.<sup><a href="#source-1" aria-label="Source 1" style="font-size: 13px; text-decoration: none; color: #2F6A6F">1</a></sup></p>
+<p id="source-1" style="margin: 0; font-size: 14px; line-height: 1.6; color: #56626A">1. Siemens EDA and Wilson Research Group, <a href="https://blogs.sw.siemens.com/verificationhorizons/2025/09/03/why-first-silicon-success-is-getting-harder-for-system-companies" style="color: #56626A">2024 Functional Verification Study</a>: 14% of ASIC and SoC projects achieved first-silicon success.</p>
 </div>
 </div>
-<p style="margin: 0; max-width: 17em; font-weight: 300; font-size: clamp(38px, 4.6vw, 68px); line-height: 1.04; letter-spacing: -0.04em">The speed of feedback is the speed of design.</p>
-<p id="source-1" style="margin: 0; max-width: 60em; font-size: 14px; line-height: 1.6; color: #56626A">1. Siemens EDA and Wilson Research Group, <a href="https://blogs.sw.siemens.com/verificationhorizons/2025/09/03/why-first-silicon-success-is-getting-harder-for-system-companies" style="color: #56626A">2024 Functional Verification Study</a>: 14% of ASIC and SoC projects achieved first-silicon success.</p>
+<p style="margin: 0; padding-top: 48px; border-top: 1px solid #B3BCBE; max-width: 14em; font-weight: 300; font-size: clamp(36px, 4.2vw, 58px); line-height: 1.06; letter-spacing: -0.035em; color: #22272A">The speed of feedback is the speed of design.</p>
 </section>
 
 <section id="loop" style="background: #DCE1DF">
-<div class="nth-x nth-sec" style="max-width: 1280px; margin: 0 auto; padding: 120px 40px; display: flex; flex-direction: column; gap: 56px">
-<div style="display: flex; flex-direction: column; gap: 18px; max-width: 40em">
-<h2 style="margin: 0; font-weight: 300; font-size: clamp(34px, 3.8vw, 54px); line-height: 1.06; letter-spacing: -0.035em">How the loop turns</h2>
+<div class="nth-x nth-sec" style="max-width: 1280px; margin: 0 auto; padding: 104px 40px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 38em">
+<h2 style="margin: 0; font-weight: 300; font-size: clamp(34px, 3.6vw, 50px); line-height: 1.08; letter-spacing: -0.03em">How the loop turns</h2>
 <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #4C575E">Four steps, repeated. Each pass leaves the design better than the last, and the faster each pass runs, the further it climbs.</p>
 </div>
 <ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 40px 32px">
-<li style="display: flex; flex-direction: column; gap: 12px; padding-top: 20px; border-top: 1px solid #A9B3B5">
+<li style="display: flex; flex-direction: column; gap: 10px; padding-top: 22px; border-top: 1px solid #B3BCBE">
 <span style="font-size: 15px; color: #56626A">Step 1</span>
-<h3 style="margin: 0; font-weight: 500; font-size: 21px; letter-spacing: -0.015em">Propose</h3>
+<h3 style="margin: 0; font-weight: 500; font-size: 20px; line-height: 1.3; letter-spacing: -0.01em">Propose</h3>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4C575E">A change at any level, from an engineer, an optimiser or an AI agent.</p>
 </li>
-<li style="display: flex; flex-direction: column; gap: 12px; padding-top: 20px; border-top: 2px solid #2F6A6F">
+<li style="display: flex; flex-direction: column; gap: 10px; padding-top: 22px; border-top: 2px solid #2F6A6F">
 <span style="font-size: 15px; color: #2F6A6F">Step 2, today&#39;s bottleneck</span>
-<h3 style="margin: 0; font-weight: 500; font-size: 21px; letter-spacing: -0.015em">Check, in seconds</h3>
+<h3 style="margin: 0; font-weight: 500; font-size: 20px; line-height: 1.3; letter-spacing: -0.01em">Check, in seconds</h3>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4C575E">Fast predictions of timing, power and area, so only promising changes go further.</p>
 </li>
-<li style="display: flex; flex-direction: column; gap: 12px; padding-top: 20px; border-top: 1px solid #A9B3B5">
+<li style="display: flex; flex-direction: column; gap: 10px; padding-top: 22px; border-top: 1px solid #B3BCBE">
 <span style="font-size: 15px; color: #56626A">Step 3</span>
-<h3 style="margin: 0; font-weight: 500; font-size: 21px; letter-spacing: -0.015em">Confirm</h3>
+<h3 style="margin: 0; font-weight: 500; font-size: 20px; line-height: 1.3; letter-spacing: -0.01em">Confirm</h3>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4C575E">Your signoff tools verify the result. Nothing is called better until they agree.</p>
 </li>
-<li style="display: flex; flex-direction: column; gap: 12px; padding-top: 20px; border-top: 1px solid #A9B3B5">
+<li style="display: flex; flex-direction: column; gap: 10px; padding-top: 22px; border-top: 1px solid #B3BCBE">
 <span style="font-size: 15px; color: #56626A">Step 4</span>
-<h3 style="margin: 0; font-weight: 500; font-size: 21px; letter-spacing: -0.015em">Keep only if better</h3>
+<h3 style="margin: 0; font-weight: 500; font-size: 20px; line-height: 1.3; letter-spacing: -0.01em">Keep only if better</h3>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4C575E">Improvements stay, and everything else becomes a lesson for the next pass.</p>
 </li>
 </ol>
 </div>
 </section>
 
-<section id="nth" class="nth-x nth-sec" style="max-width: 1280px; margin: 0 auto; padding: 120px 40px; display: flex; flex-wrap: wrap; gap: 48px 80px; align-items: center">
-<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-<h2 style="max-width: 12em; margin: 0; font-weight: 300; font-size: clamp(34px, 3.8vw, 54px); line-height: 1.06; letter-spacing: -0.035em">Your n<sup style="font-size: 0.45em; letter-spacing: 0">th</sup> chip should be your best one.</h2>
-<p style="margin: 0; max-width: 32em; font-size: 19px; line-height: 1.65; color: #4C575E">The loop doesn't just improve your design. It improves itself. Every run sharpens the checks and makes the next proposals smarter, so each design starts where the last one finished. That is where our name comes from.</p>
+<section id="nth" class="nth-x nth-sec" style="max-width: 1280px; margin: 0 auto; padding: 104px 40px; display: flex; flex-wrap: wrap; gap: 48px 96px; align-items: center">
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2 style="max-width: 11em; margin: 0; font-weight: 300; font-size: clamp(34px, 3.6vw, 50px); line-height: 1.08; letter-spacing: -0.03em">Your n<sup style="font-size: 0.45em; letter-spacing: 0">th</sup> chip should be your best one.</h2>
+<p style="max-width: 32em; margin: 0; font-size: 19px; line-height: 1.65; color: #4C575E">The loop doesn&#39;t just improve your design. It improves itself. Every run sharpens the checks and makes the next proposals smarter, so each design starts where the last one finished. That is where our name comes from.</p>
 </div>
-<figure style="flex: 1 1 380px; min-width: 0; max-width: 520px; margin: 0">
-<svg viewBox="0 0 440 462" role="img" aria-label="Two loops, one inside the other. The inner loop: this design gets better. The outer loop: the system gets better." style="width: 100%; height: auto; display: block">
-<defs>
-<marker id="arr-o" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#56626A"></path></marker>
-<marker id="arr-i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F6A6F"></path></marker>
-</defs>
-<path d="M 220 30 A 190 190 0 1 1 41 155" fill="none" stroke="#56626A" stroke-width="1.6" marker-end="url(#arr-o)"></path>
-<path d="M 220 110 A 110 110 0 1 1 116 186" fill="none" stroke="#2F6A6F" stroke-width="2.4" marker-end="url(#arr-i)"></path>
-<text x="220" y="212" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-size="17" font-weight="500" fill="#2F6A6F">This design</text>
-<text x="220" y="236" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-size="17" font-weight="500" fill="#2F6A6F">gets better</text>
-<text x="220" y="450" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-size="17" fill="#4C575E">The system gets better</text>
-</svg>
+<figure style="flex: 0 1 400px; min-width: 0; margin: 0 auto">
+<svg viewBox="0 0 400 400" role="img" aria-label="Two loops, one inside the other. Inner loop: this design gets better. Outer loop: the system gets better." style="width: 100%; height: auto; display: block"><circle cx="200" cy="200" r="168" fill="none" stroke="#7C878D" stroke-width="1.5"></circle><circle cx="200" cy="200" r="92" fill="rgba(47,106,111,0.07)" stroke="#2F6A6F" stroke-width="2.5"></circle><polygon points="360.9,151.0 362.4,135.2 349.7,139.8" fill="#7C878D"></polygon><polygon points="39.1,249.0 37.6,264.8 50.3,260.2" fill="#7C878D"></polygon><polygon points="283.0,240.9 295.6,228.4 281.5,223.3" fill="#2F6A6F"></polygon><polygon points="117.0,159.1 104.4,171.6 118.5,176.7" fill="#2F6A6F"></polygon><text x="200" y="196" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-size="17" font-weight="500" fill="#2F6A6F">This design</text><text x="200" y="219" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-size="17" font-weight="500" fill="#2F6A6F">gets better</text><rect x="108" y="19" width="184" height="26" fill="#E6E9E7"></rect><text x="200" y="38" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-size="16" fill="#4C575E">The system gets better</text></svg>
 </figure>
 </section>
 
 <section id="security" style="background: #DCE1DF">
-<div class="nth-x nth-sec" style="max-width: 1280px; margin: 0 auto; padding: 120px 40px; display: flex; flex-wrap: wrap; gap: 40px 80px; align-items: flex-start">
-<h2 style="flex: 1 1 380px; max-width: 12em; margin: 0; font-weight: 300; font-size: clamp(34px, 3.8vw, 54px); line-height: 1.06; letter-spacing: -0.035em">Your designs never leave your walls.</h2>
-<ul style="flex: 1 1 480px; margin: 0; padding: 0; list-style: none; border-top: 1px solid #A9B3B5">
-<li style="display: flex; gap: 16px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid #A9B3B5"><span aria-hidden="true" style="flex: 0 0 auto; width: 9px; height: 9px; background: #2F6A6F; transform: translateY(-2px)"></span><span style="font-size: 19px; line-height: 1.55">Runs in your cloud account, or fully on-premises with no internet connection.</span></li>
-<li style="display: flex; gap: 16px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid #A9B3B5"><span aria-hidden="true" style="flex: 0 0 auto; width: 9px; height: 9px; background: #2F6A6F; transform: translateY(-2px)"></span><span style="font-size: 19px; line-height: 1.55">Your designs are never used to train our models.</span></li>
-<li style="display: flex; gap: 16px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid #A9B3B5"><span aria-hidden="true" style="flex: 0 0 auto; width: 9px; height: 9px; background: #2F6A6F; transform: translateY(-2px)"></span><span style="font-size: 19px; line-height: 1.55">Works alongside the tools you already use for signoff. Nothing to rip out.</span></li>
+<div class="nth-x nth-sec" style="max-width: 1280px; margin: 0 auto; padding: 104px 40px; display: flex; flex-wrap: wrap; gap: 32px 80px; align-items: flex-start">
+<h2 style="flex: 1 1 380px; max-width: 11em; margin: 0; font-weight: 300; font-size: clamp(34px, 3.6vw, 50px); line-height: 1.08; letter-spacing: -0.03em">Your designs never leave your walls.</h2>
+<ul style="flex: 1 1 480px; margin: 0; padding: 0; list-style: none; border-top: 1px solid #B3BCBE">
+<li style="display: flex; gap: 16px; align-items: baseline; padding: 20px 0; border-bottom: 1px solid #B3BCBE"><span aria-hidden="true" style="flex: 0 0 auto; width: 8px; height: 8px; border-radius: 50%; background: #2F6A6F; transform: translateY(-3px)"></span><span style="font-size: 18px; line-height: 1.55; color: #22272A">Runs in your cloud account, or fully on-premises with no internet connection.</span></li>
+<li style="display: flex; gap: 16px; align-items: baseline; padding: 20px 0; border-bottom: 1px solid #B3BCBE"><span aria-hidden="true" style="flex: 0 0 auto; width: 8px; height: 8px; border-radius: 50%; background: #2F6A6F; transform: translateY(-3px)"></span><span style="font-size: 18px; line-height: 1.55; color: #22272A">Your designs are never used to train our models.</span></li>
+<li style="display: flex; gap: 16px; align-items: baseline; padding: 20px 0; border-bottom: 1px solid #B3BCBE"><span aria-hidden="true" style="flex: 0 0 auto; width: 8px; height: 8px; border-radius: 50%; background: #2F6A6F; transform: translateY(-3px)"></span><span style="font-size: 18px; line-height: 1.55; color: #22272A">Works alongside the tools you already use for signoff. Nothing to rip out.</span></li>
 </ul>
 </div>
 </section>
 
-<section id="contact" class="nth-x nth-sec" style="max-width: 1280px; margin: 0 auto; padding: 136px 40px 120px; display: flex; flex-direction: column; gap: 28px; align-items: flex-start">
-<h2 style="max-width: 15em; margin: 0; font-weight: 300; font-size: clamp(38px, 4.6vw, 64px); line-height: 1.04; letter-spacing: -0.04em">Designing chips? Let's talk.</h2>
-<p style="margin: 0; max-width: 34em; font-size: 19px; line-height: 1.65; color: #4C575E">We're working closely with a small number of design partners. Tell us where your iteration is slowest.</p>
-<a href="mailto:krish@nthsilicon.com?subject=Design%20partnership" style="text-decoration: none; padding: 17px 28px; border-radius: 999px; background: #2F6A6F; color: #F2F5F3; font-size: 17px; font-weight: 500">Email krish@nthsilicon.com</a>
+<section id="contact" class="nth-x nth-sec" style="max-width: 1280px; margin: 0 auto; padding: 104px 40px; display: flex; flex-wrap: wrap; gap: 32px 80px; align-items: flex-end; justify-content: space-between">
+<div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-weight: 300; font-size: clamp(34px, 3.6vw, 50px); line-height: 1.08; letter-spacing: -0.03em">Designing chips? Let&#39;s talk.</h2>
+<p style="max-width: 32em; margin: 0; font-size: 19px; line-height: 1.65; color: #4C575E">We&#39;re working closely with a small number of design partners. Tell us where your iteration is slowest.</p>
+</div>
+<a href="mailto:krish@nthsilicon.com?subject=Design%20partnership" style="flex: 0 0 auto; text-decoration: none; padding: 16px 26px; border-radius: 999px; background: #2F6A6F; color: #F2F5F3; font-size: 16px; font-weight: 500">Email krish@nthsilicon.com</a>
 </section>
 </main>
 
-<footer class="nth-x" style="max-width: 1280px; margin: 0 auto; padding: 28px 40px 40px; display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; font-size: 15px; color: #56626A; border-top: 1px solid #C3CBCC">
+<footer class="nth-x" style="max-width: 1280px; margin: 0 auto; padding: 0 40px 40px">
+<div style="display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; padding-top: 28px; border-top: 1px solid #C3CBCC; font-size: 15px; color: #56626A">
 <span>© 2026 Nth Silicon</span>
-<span>Careers: we're hiring engineers who want to work on this. <a href="mailto:krish@nthsilicon.com?subject=Careers" style="color: #56626A">krish@nthsilicon.com</a></span>
+<span>Careers: we&#39;re hiring engineers who want to work on this. <a href="mailto:krish@nthsilicon.com?subject=Careers" style="color: #56626A">krish@nthsilicon.com</a></span>
+</div>
 </footer>
+
 
 </div>
 <script>
